@@ -1,0 +1,7 @@
+{
+  "name": "shower-meter",
+  "version": "0.1.0",
+  "description": "Counts your AI requests and converts the water into showers, so you can feel exactly as guilty as the data says (barely).",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
