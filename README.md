@@ -1,5 +1,7 @@
 # Shower Meter 🚿
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 How many showers has your AI coding used? A tiny, silly skill for **T3 Code** that reads T3's own history
 and converts your AI usage into the only unit that matters: showers.
 
